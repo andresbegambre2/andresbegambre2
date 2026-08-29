@@ -139,7 +139,7 @@ Full-stack platform designed to manage restaurant operations, customer ordering,
 
 ---
 
-## CódigoClaro — Secure Code Analysis Platform
+## CodeInsight — Secure Code Analysis Platform
 
 Platform designed to safely inspect uploaded software projects without executing their source code.
 
@@ -157,7 +157,7 @@ Includes static security checks, quality analysis, dependency inspection and sec
 
 ---
 
-## GestiónComercial — Business Management System
+## BusinessFlow — Business Management System
 
 Business management application focused on customers, sales, inventory, suppliers, purchases, payments and accounts receivable.
 
@@ -169,6 +169,7 @@ Designed around real business workflows and financial tracking.
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
 </p>
+[View Repository](https://github.com/andresbegambre2/GestionComercial)
 
 ---
 
@@ -185,6 +186,8 @@ Planned around real dental workflows including patients, appointments, clinical 
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
 </p>
+
+[View Repository](https://github.com/andresbegambre2/NovaDent)
 
 ---
 
