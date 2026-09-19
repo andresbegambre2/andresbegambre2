@@ -139,23 +139,6 @@ Full-stack platform designed to manage restaurant operations, customer ordering,
 
 ---
 
-## CodeInsight — Secure Code Analysis Platform
-
-Platform designed to safely inspect uploaded software projects without executing their source code.
-
-Includes static security checks, quality analysis, dependency inspection and secure ZIP processing.
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
-</p>
-
-[View Repository](https://github.com/andresbegambre2/codigo-claro)
-
----
 
 ## BusinessFlow — Business Management System
 
